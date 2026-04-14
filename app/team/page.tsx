@@ -1,6 +1,7 @@
 "use client";
 import React, { useState, useEffect } from "react";
 import { supabase } from "../../lib/supabaseClient";
+// @ts-ignore
 import confetti from "canvas-confetti";
 
 // --- CSS Animations for the "Jumping" UI ---
